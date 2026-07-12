@@ -52,7 +52,7 @@ const Hero = () => {
       <div className="hero-image-side">
         <div className="hero-image-wrapper">
           <div className="hero-image-card">
-            <img src="/hero_graphic.png" alt="Creative code graphic" />
+            <img src={process.env.PUBLIC_URL + '/hero_graphic.png'} alt="Creative code graphic" />
           </div>
         </div>
       </div>

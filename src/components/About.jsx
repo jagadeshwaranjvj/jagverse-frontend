@@ -60,7 +60,7 @@ const About = () => {
 
       <div className="about-left">
         <div className="about-image-wrapper">
-          <img src="/about_bg.png" alt="Sleek abstract geometry" />
+          <img src={process.env.PUBLIC_URL + '/about_bg.png'} alt="Sleek abstract geometry" />
           <div className="about-image-overlay"></div>
         </div>
       </div>
