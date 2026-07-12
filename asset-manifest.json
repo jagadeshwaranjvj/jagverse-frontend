@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/jagverse-frontend/static/css/main.b9220041.css",
+    "main.js": "/jagverse-frontend/static/js/main.cf1284ec.js",
+    "index.html": "/jagverse-frontend/index.html",
+    "main.b9220041.css.map": "/jagverse-frontend/static/css/main.b9220041.css.map",
+    "main.cf1284ec.js.map": "/jagverse-frontend/static/js/main.cf1284ec.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b9220041.css",
+    "static/js/main.cf1284ec.js"
+  ]
+}
